@@ -1,0 +1,5 @@
+{
+  "name": "DIGITALINID",
+  "description": "A tool to generate videos using Google's VEO model.",
+  "requestFramePermissions": []
+}
